@@ -19,16 +19,9 @@ X is maintained for:
 
 ## Documentation
 
-### Active X repositories
-
 *  The [X library](the-x-Library): a C++ library which contains EKF, VIO, and vision modules.
 
 *  [x_vio_ros](xvio-ros): a ROS wrapper the xVIO module of the X library.
-
-### Archives
-
-Deprecated or unused projects are archived in Github. They become read-only, unless their owner decides to unarchive them.
-
 
 
 ## Contributing
