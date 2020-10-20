@@ -25,16 +25,9 @@ X is maintained for:
 
 *  [x_vio_ros](xvio-ros): a ROS wrapper the xVIO module of the X library.
 
-
-### External dependencies
-
-The [x_external](https://fornat1.jpl.nasa.gov/x/x_external) group includes the source code for the external dependencies of the X framework which are not available as Ubuntu packages.
-
-*  [x_opencv3_catkin](https://fornat1.jpl.nasa.gov/x/x_external/x_opencv3_catkin): a catkin wrapper for OpenCV 3 from source, if desired. Otherwise, X will natively link to the OpenCV 3 or 4 system install coming with Ubuntu.
-
 ### Archives
 
-Deprecated or unused projects are archived in Gitlab. They become read-only, unless their owner decides to unarchive them.
+Deprecated or unused projects are archived in Github. They become read-only, unless their owner decides to unarchive them.
 
 
 
