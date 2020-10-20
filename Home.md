@@ -7,8 +7,10 @@ X is powered by a generic C++ library for real-time robot navigation using visua
 ## Highlights
 
 *  [Extended Navigation Capabilities for a Future Mars Science Helicopter Concept](https://ieeexplore.ieee.org/document/9172289) (IEEE Aerospace '20).
+
 *  [Thermal-Inertial Odometry for Autonomous Flight Throughout the Night](https://ieeexplore.ieee.org/document/8968238) (IROS '19)
 
+[![IROS 2019](https://drive.google.com/uc?export=view&id=1mJJywMC2prYoMMt5TofPvix93X_9Vs7c)](https://drive.google.com/file/d/1r4a6seKMUrO-bqNuRGFd3LPDlNHc077V/view?usp=sharing)
 
 ## System Requirements
 X is maintained for:
