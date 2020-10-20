@@ -2,7 +2,7 @@
 
 This is the wiki for the X navigation framework.
 
-X is powered by a generic C++ library for real-time robot navigation using visual, thermal, range, solar, GPS and inertial measurements. It also includes executables for [ROS](https://www.ros.org/), a point-based simulator and a plotting framework.
+X is powered by a generic C++ library for real-time robot navigation using visual, thermal, range, solar, GPS and inertial measurements. It also includes a wrapper for real-time state estimation with [ROS](https://www.ros.org/).
 
 ## Highlights
 
