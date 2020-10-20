@@ -36,9 +36,9 @@ Source your workspace after building
 
 # Run instructions
 
-### Run xVIO on the example dataset
+### Run xVIO on the example dataset.
 
-Download the example dataset: LINK TO COME SOON
+Download the example [dataset](https://drive.google.com/uc?export=view&id=16WPJqxQvzc65elCIG9WQ_e_PpJdqtT29).
 
 Launch xVIO
 
@@ -60,7 +60,9 @@ Start the bag
 
 `rosbag play circle_high_vel_restamped.bag --clock`
 
-The GUI outputs should look like the video below: LINK TO COME SOON
+The GUI outputs should look like the video below.
+
+[![Example output](https://drive.google.com/uc?export=view&id=1mJJywMC2prYoMMt5TofPvix93X_9Vs7c)](https://drive.google.com/file/d/1r4a6seKMUrO-bqNuRGFd3LPDlNHc077V/view?usp=sharing)
 
 
 ### Run xVIO on a custom dataset or live sensor streams
