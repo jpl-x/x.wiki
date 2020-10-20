@@ -1,4 +1,4 @@
-The [X library](https://fornat1.jpl.nasa.gov/x/x) is written in C++ and divided into four modules:
+The [X library](https://github.com/jpl-x/x) is written in C++ and divided into four modules:
 *  [xVIO](xvio): Visual-Inertial Odometry.
 *  xEKF: (Iterated) Extended Kalman Filtering
 *  xVision
