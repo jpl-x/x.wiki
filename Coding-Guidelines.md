@@ -28,7 +28,7 @@ For comment format, the X framework follows the Doxygen [Doxygen guidelines](htt
 
 # Branching
 
-The X framework follows [this](https://nvie.com/posts/a-successful-git-branching-model/) branch model. Here are a few key points:
+The X framework follows this [branching model](https://nvie.com/posts/a-successful-git-branching-model/). Here are a few key points:
 
 *  Every new software feature is developed on a separate branch.
 *  'devel' is the default development branch any developer should fork from.
@@ -37,4 +37,3 @@ The X framework follows [this](https://nvie.com/posts/a-successful-git-branching
 *  You become maintainer of a repo once you have convinced other maintainers you know the repo enough.
 *  'master' is the release branch.
 *  'devel' is merged into 'master' for each "production" release (e.g. paper, project milestone).
-*  If development stops on a branch before it can be merged, push it to the [limbo](https://fornat1.jpl.nasa.gov/x/x/wikis/home#limbo) so it doesn't clutter the main repo.
