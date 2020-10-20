@@ -5,7 +5,7 @@ The xVIO GUI window is divided between 2 windows:
 *  a 3D view in [rviz](http://wiki.ros.org/rviz),
 *  an image view and a dynamic user input menu in [rqt](http://wiki.ros.org/rqt).
 
-LINK COMING SOON
+![GUI screenshot](https://drive.google.com/uc?export=view&id=1Hj9Pg-Fvo6e8cOYQxu9xLSZf_5lJ9V3n)
 
 
 ### 3D view
