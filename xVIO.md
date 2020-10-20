@@ -1,6 +1,6 @@
 xVIO is a visual-inertial odometry implementation using a hybrid SLAM-MSCKF tightly-coupled approach. It can additionally process measurement from a laser range finder to render scale observable without excitation. It has been tested both on visible and thermal image.
 
-MISSING VIDEO
+[![IROS 2019](https://drive.google.com/uc?export=view&id=1mJJywMC2prYoMMt5TofPvix93X_9Vs7c)](https://drive.google.com/file/d/1r4a6seKMUrO-bqNuRGFd3LPDlNHc077V/view?usp=sharing)
 
 **References and citations**
 
