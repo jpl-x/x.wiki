@@ -6,7 +6,7 @@ MISSING VIDEO
 
 xVIO is described in the following publications:
 
-*  [Thermal-Inertial Odometry for Autonomous Flight Throughout the Night](ttps://ieeexplore.ieee.org/document/8968238)
+*  [Thermal-Inertial Odometry for Autonomous Flight Throughout the Night](https://ieeexplore.ieee.org/document/8968238)
 ```
 @inproceedings{delaune2019iros,
   title={\href{https://ieeexplore.ieee.org/document/8968238}{Thermal-Inertial Odometry for Autonomous Flight Throughout the Night}},
