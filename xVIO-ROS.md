@@ -42,11 +42,11 @@ Download the example [dataset](https://drive.google.com/uc?export=view&id=16WPJq
 
 Launch xVIO
 
-`roslaunch x_vio vio.launch`
+`roslaunch x_vio_ros vio.launch`
 
 In another terminal, start the xVIO GUI
 
-`roscd x_vio/scripts/`
+`roscd x_vio_ros/scripts/`
 
 `./load_gui.sh`
 
