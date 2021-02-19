@@ -62,7 +62,7 @@ Start the bag
 
 The GUI outputs should look like the video below.
 
-[![Example output](https://drive.google.com/file/d/1pBwWX_rrgnvyeUJEs6_CBRDpybxtFmJ6/view?usp=sharing)](https://drive.google.com/file/d/1X0bQ6eSymTRpbDl7Kz5tsKEqyoqkWum9/view?usp=sharing)
+[![Example output](https://drive.google.com/uc?export=view&id=1pBwWX_rrgnvyeUJEs6_CBRDpybxtFmJ6)](https://drive.google.com/file/d/1X0bQ6eSymTRpbDl7Kz5tsKEqyoqkWum9/view?usp=sharing)
 
 
 ### Run xVIO on a custom dataset or live sensor streams
