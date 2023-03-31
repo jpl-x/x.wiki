@@ -38,7 +38,7 @@ Source your workspace after building
 
 ### Run xVIO on the example dataset.
 
-Download the example [dataset](https://drive.google.com/uc?export=view&id=16WPJqxQvzc65elCIG9WQ_e_PpJdqtT29).
+Download the example [dataset](https://drive.google.com/file/d/1GOKA-OVcAH-L1VUZWAWFs3SIvNbX5CIb/view?usp=sharing).
 
 Launch xVIO
 
